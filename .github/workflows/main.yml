@@ -718,7 +718,7 @@ jobs:
         mkdir -p dist
         mv "${{ github.workspace }}/output/Minecraft Bedrock Launcher.dmg" "dist/${DMG_FILENAME}"
     - name: Upload Build Artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: dmg-${{ matrix.target }}
         path: dist
